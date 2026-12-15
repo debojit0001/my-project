@@ -1,33 +1,54 @@
-# Hi there 👋, I'm Debojit Dutta
+# 💰 Expense Tracker (Python)
 
-🎓 BCA Student | 💻 Aspiring Software Developer | 🐍 Python Learner
+## 📌 About the Project
+Expense Tracker is a simple Python-based application designed to manage and track daily expenses. It helps users record their income and expenses, monitor spending, and maintain financial records.
 
-### 👨‍💻 About Me
-- 🎓 Currently pursuing Bachelor of Computer Applications (BCA).
-- 🌱 Learning Python, C Programming and Data Structures.
-- 💡 Interested in Software Development, AI and Technology.
-- 🚀 Building projects to improve my programming skills.
-- 📚 Always curious to learn new technologies.
+This project is developed as part of my learning journey as a BCA student.
 
-### 🛠️ Skills & Technologies
-- Python
-- C Programming
-- HTML & CSS (Learning)
-- Data Structures & Algorithms (Learning)
-- Git & GitHub
+## 🚀 Features
+- Add new expenses
+- View all transactions
+- Track daily spending
+- Manage income and expenses
+- Store transaction records
+- Simple and user-friendly interface
 
-### 📂 My Projects
-- 💰 Expense Tracker – A Python-based expense management application.
-- 📚 Personal Book Stack – A beginner-friendly programming project.
+## 🛠️ Technologies Used
+- Python 3
+- CSV File Handling
+- File Handling
 
-### 🎯 Goals
-- Improve my programming skills.
-- Build real-world projects.
-- Contribute to open-source projects.
-- Become a skilled software developer.
+## 📂 Project Structure
+```text
+Expense-Tracker/
+│
+├── expense_tracker.py
+├── transactions.csv
+├── budgets.csv
+├── README.md
+├── .gitignore
+├── LICENSE
+└── screenshots/
+```
 
-### 📫 Connect With Me
-- GitHub: Debojit Dutta
+## ▶️ How to Run
 
----
-⭐ Thanks for visiting my profile!
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Run the following command:
+
+```bash
+python expense_tracker.py
+```
+
+## 🎯 Project Objective
+The main objective of this project is to improve my Python programming skills and understand file handling, data management, and basic programming concepts.
+
+## 👨‍💻 Developer
+**Debojit Dutta**
+
+BCA Student | Python Learner | Aspiring Software Developer
+
+## 📜 License
+This project is available for educational and learning purposes.
